@@ -1,0 +1,20 @@
+{
+  "name": "project_management_platform",
+  "version": "1.0.0",
+  "description": "This is the project management platform backend project for the practice.",
+  "keywords": [
+    "Project",
+    "Management",
+    "Platform"
+  ],
+  "license": "ISC",
+  "author": "Krunal Patel",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node index.js"
+  },
+  "devDependencies": {
+    "prettier": "3.10.1"
+  }
+}
