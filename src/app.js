@@ -16,12 +16,12 @@ app.use(cookieParser());
 // cors configurations
 
 app.use(
-  cors({
-    origin: process.env.CORS_ORIGIN?.split(",") || "http://localhost:5173",
-    credentials: true,
-    methods: ["POST", "GET", "PUT", "PATCH", "DELETE", "OPTIONS"],
-    allowedHeaders: ["Authorization", "Content-Type"],
-  }),
+	cors({
+		origin: process.env.CORS_ORIGIN?.split(",") || "http://localhost:5173",
+		credentials: true,
+		methods: ["POST", "GET", "PUT", "PATCH", "DELETE", "OPTIONS"],
+		allowedHeaders: ["Authorization", "Content-Type"],
+	}),
 );
 
 // import the routes
@@ -34,7 +34,7 @@ app.use("/api/v1/healthcheck", healthCheckRouter);
 
 import authRouter from "./routes/auth.route.js";
 
-app.use("/api/v1/auth", authRouter)
+app.use("/api/v1/auth", authRouter);
 
 // import login routes
 
@@ -45,7 +45,7 @@ app.use("/api/v1/auth", authRouter)
 // '/' home router path
 
 app.get("/", (req, res) => {
-  res.send("Welcome to the Project!");
+	res.send("Welcome to the Project!");
 });
 
 export default app;

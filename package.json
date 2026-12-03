@@ -1,34 +1,34 @@
 {
-  "name": "project_management_platform",
-  "version": "1.0.0",
-  "description": "This is the project management platform backend project for the practice.",
-  "keywords": [
-    "Project",
-    "Management",
-    "Platform"
-  ],
-  "license": "ISC",
-  "author": "Krunal Patel",
-  "type": "module",
-  "main": "index.js",
-  "scripts": {
-    "dev": "nodemon src/index.js",
-    "start": "node src/index.js"
-  },
-  "devDependencies": {
-    "nodemon": "^3.1.14",
-    "prettier": "3.10.1"
-  },
-  "dependencies": {
-    "bcrypt": "^6.0.0",
-    "cookie-parser": "^1.4.7",
-    "cors": "^2.8.6",
-    "dotenv": "^18.0.10",
-    "express": "^5.3.0",
-    "express-validator": "^7.3.2",
-    "jsonwebtoken": "^9.0.3",
-    "mailgen": "^2.0.36",
-    "mongoose": "^9.12.2",
-    "nodemailer": "^10.6.2"
-  }
+	"name": "project_management_platform",
+	"version": "1.0.0",
+	"description": "This is the project management platform backend project for the practice.",
+	"keywords": [
+		"Project",
+		"Management",
+		"Platform"
+	],
+	"license": "ISC",
+	"author": "Krunal Patel",
+	"type": "module",
+	"main": "index.js",
+	"scripts": {
+		"dev": "nodemon src/index.js",
+		"start": "node src/index.js"
+	},
+	"devDependencies": {
+		"nodemon": "^3.1.14",
+		"prettier": "3.10.1"
+	},
+	"dependencies": {
+		"bcrypt": "^6.0.0",
+		"cookie-parser": "^1.4.7",
+		"cors": "^2.8.6",
+		"dotenv": "^18.0.10",
+		"express": "^5.3.0",
+		"express-validator": "^7.3.2",
+		"jsonwebtoken": "^9.0.3",
+		"mailgen": "^2.0.36",
+		"mongoose": "^9.12.2",
+		"nodemailer": "^10.6.2"
+	}
 }
