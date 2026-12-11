@@ -1,18 +1,18 @@
 import mongoose, { Schema } from "mongoose";
 
-import { AvailableUserRole, UserRolesEnum } from "../utils/constants";
+import { AvailableUserRole, UserRolesEnum } from "../utils/constants.js";
 
 const projectMemberSchema = new Schema(
 	{
 		user: {
 			type: Schema.Types.ObjectId,
 			ref: "User",
-			requried: true,
+			required: true,
 		},
 		project: {
 			type: Schema.Types.ObjectId,
 			ref: "Project",
-			requried: true,
+			required: true,
 		},
 		role: {
 			type: String,

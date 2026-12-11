@@ -3,7 +3,7 @@ import mongoose, { Schema } from "mongoose";
 const projectSchema = new Schema(
 	{
 		name: {
-			trpe: String,
+			type: String,
 			required: true,
 			unique: true,
 			trim: true,
@@ -14,7 +14,7 @@ const projectSchema = new Schema(
 		createdBy: {
 			type: Schema.Types.ObjectId,
 			ref: "User",
-			required: true,
+			required: true
 		},
 	},
 	{ timestamps: true },

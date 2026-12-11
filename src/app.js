@@ -44,6 +44,12 @@ app.use("/api/v1/auth", authRouter);
 
 // '/' home router path
 
+// Project routes
+
+import projectRouter from "./routes/project.route.js"
+
+app.use("/api/v1/projects", projectRouter)
+
 app.get("/", (req, res) => {
 	res.send("Welcome to the Project!");
 });

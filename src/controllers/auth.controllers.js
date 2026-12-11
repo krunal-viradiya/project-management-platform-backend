@@ -302,7 +302,7 @@ const forgotPasswordRequest = asyncHandler(async (req, res, next) => {
 		subject: "Password reset request",
 		mailgenContent: forgotPasswordMailgenContent(
 			user.username,
-			`${process.env.FORGOT_PASSWORD - REDIRECT - URL}/${unhashdToken}`,
+			`${process.env.FORGOT_PASSWORD_REDIRECT_URL}/${unhashdToken}`,
 		),
 	});
 
@@ -317,7 +317,10 @@ const resetForgotPassword = asyncHandler(async (req, res, next) => {
 	const { resetToken } = req.params;
 	const { newPassword } = req.body;
 
-	let hashedToken = crypto.createHash("sha256").update(resetToken).digest("hex");
+	let hashedToken = crypto
+        .createHash("sha256")
+        .update(resetToken)
+        .digest("hex");
 
 	const user = await User.findOne({
 		forgotPasswordToken: hashedToken,
